@@ -6,4 +6,4 @@ Feel free to reach out if you have any questions or would like to connect. I'm o
 
 Email: kalashjain54@gmail.com
 
-Phone number:+91 9754301892
+Phone: +91 9754301892
